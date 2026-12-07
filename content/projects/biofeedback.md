@@ -4,10 +4,13 @@ date: 2025-07-04
 type: docs
 weight: 1
 bookToc: false
-bookHidden: true
 ---
 
-O
+# Biosignal Sound System
+
+Polar BLE HR -> Custom android app with polar SDK -> OSC.
+
+OSC then gets parsed for realtime execution on max/msp.
 
 [polar base app](https://github.com/polarofficial/polar-ble-sdk)
 

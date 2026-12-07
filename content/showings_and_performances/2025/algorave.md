@@ -2,7 +2,7 @@
 title: "Algorave"
 date: 2025-06-13
 type: docs
-weight: 1
+weight: 2
 bookToc: false
 ---
 

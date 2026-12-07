@@ -1,8 +1,8 @@
 ---
-title: "BrownBuilding"
+title: "Neurology @ Brown Building"
 date: 2025-04-05
 type: docs
-weight: 1
+weight: 2
 ---
 
 # Neurology
